@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Variables & Types</title></head><body>
+<h2>Variables & Types</h2><pre id="out"></pre><script>
+let age = 10; const name = "Henry"; var isStudent = true; let nothing = null; let notDefined; let big = 9007199254740991n; let sym = Symbol('id');
+const lines = [`age (${typeof age}) = ${age}`,`name (${typeof name}) = ${name}`,`isStudent (${typeof isStudent}) = ${isStudent}`,`nothing (typeof null is object) = ${nothing}`,`notDefined (${typeof notDefined}) = ${notDefined}`,`big (${typeof big}) = ${big}`,`sym (${typeof sym}) = ${sym.toString()}`];
+document.getElementById('out').textContent = lines.join('\n');
+</script></body></html>

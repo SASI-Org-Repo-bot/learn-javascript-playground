@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Objects</title></head><body>
+<h2>Objects</h2><pre id="out"></pre><script>
+const student={id:101,name:"Henry",skills:["HTML","CSS"],addSkill(skill){this.skills.push(skill);}};
+student.grade="5th"; student["homeroom"]="B"; student.addSkill("JavaScript");
+const {name,grade}=student; const clone={...student,id:999};
+document.getElementById('out').textContent=JSON.stringify({student,picked:{name,grade},clone},null,2);
+</script></body></html>
